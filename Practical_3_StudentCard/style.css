@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid blue;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px gray;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background-color: lightyellow;
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 85%;
+    }
+}
